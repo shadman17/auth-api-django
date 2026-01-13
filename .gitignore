@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+
+# Django
+db.sqlite3
+*.log
+staticfiles/
+media/
+
+# Environment variables
+.env
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# PostgreSQL / database artifacts
+authdb
+authdb/
+pgdata/
+*.sql
+
+# Docker
+*.tar
+.dockerignore
+
+# IDEs
+.vscode/
+.idea/
